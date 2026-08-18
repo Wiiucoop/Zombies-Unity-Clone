@@ -17,6 +17,6 @@ public class TimedObjectDestructor : MonoBehaviour
         {
             transform.DetachChildren();
         }
-        DestroyObject(gameObject);
+        Destroy(gameObject);
     }
 }
