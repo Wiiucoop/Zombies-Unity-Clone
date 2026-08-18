@@ -2,7 +2,7 @@
 using System.Collections;
 
 public class EnemyController : MonoBehaviour {
-	NavMeshAgent nav; 
+	UnityEngine.AI.NavMeshAgent nav; 
 	Transform player;
 	Animator controller;
 	GameManagement game;
@@ -23,7 +23,7 @@ public class EnemyController : MonoBehaviour {
 	CapsuleCollider capsuleCollider;
 	// Use this for initialization
 	void Awake () {
-		nav = GetComponent <NavMeshAgent> ();
+		nav = GetComponent <UnityEngine.AI.NavMeshAgent> ();
 		player = GameObject.FindGameObjectWithTag ("Player").transform;
 		controller = GetComponentInParent<Animator> ();
 		game = FindObjectOfType<GameManagement> ();

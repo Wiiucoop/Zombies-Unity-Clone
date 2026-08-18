@@ -1,0 +1,35 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zombies-Unity-Clone", "Assembly-CSharp-firstpass.csproj", "{D6F2C7E5-9BF5-F009-10A5-12822E4FA839}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zombies-Unity-Clone", "Assembly-CSharp.csproj", "{6706B250-27BB-D19C-7AD2-3AFBB55A0F7A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zombies-Unity-Clone", "Assembly-CSharp-Editor.csproj", "{8205106E-9573-2451-8975-AB1357C222C2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D6F2C7E5-9BF5-F009-10A5-12822E4FA839}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6F2C7E5-9BF5-F009-10A5-12822E4FA839}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6F2C7E5-9BF5-F009-10A5-12822E4FA839}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6F2C7E5-9BF5-F009-10A5-12822E4FA839}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6706B250-27BB-D19C-7AD2-3AFBB55A0F7A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6706B250-27BB-D19C-7AD2-3AFBB55A0F7A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6706B250-27BB-D19C-7AD2-3AFBB55A0F7A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6706B250-27BB-D19C-7AD2-3AFBB55A0F7A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8205106E-9573-2451-8975-AB1357C222C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8205106E-9573-2451-8975-AB1357C222C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8205106E-9573-2451-8975-AB1357C222C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8205106E-9573-2451-8975-AB1357C222C2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(MonoDevelopProperties) = preSolution
+		StartupItem = Assembly-CSharp.csproj
+	EndGlobalSection
+EndGlobal

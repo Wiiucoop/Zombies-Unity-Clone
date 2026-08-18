@@ -7,7 +7,7 @@ public class ZombieController : MonoBehaviour {
 	Transform player;               // Reference to the player's position.
 	public float playerHealth;      // Reference to the player's health.
 	float enemyHealth;        // Reference to this enemy's health.
-	NavMeshAgent nav;               // Reference to the nav mesh agent.
+	UnityEngine.AI.NavMeshAgent nav;               // Reference to the nav mesh agent.
 	Animator controller;
 	
 	void Awake ()
@@ -16,7 +16,7 @@ public class ZombieController : MonoBehaviour {
 		player = GameObject.FindGameObjectWithTag ("Player").transform;
 		//playerHealth = player.GetComponent <PlayerHealth> ();
 		//enemyHealth = GetComponent <EnemyHealth> ();
-		nav = GetComponent <NavMeshAgent> ();
+		nav = GetComponent <UnityEngine.AI.NavMeshAgent> ();
 		controller = GetComponentInParent<Animator> ();
 	}
 	

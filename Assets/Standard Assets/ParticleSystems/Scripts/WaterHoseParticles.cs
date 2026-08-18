@@ -20,7 +20,7 @@ namespace UnityStandardAssets.Effects
 
 
         private void OnParticleCollision(GameObject other)
-        {
+        {/*
             int safeLength = m_ParticleSystem.GetSafeCollisionEventSize();
 
             if (m_CollisionEvents.Length < safeLength)
@@ -49,7 +49,7 @@ namespace UnityStandardAssets.Effects
                 other.BroadcastMessage("Extinguish", SendMessageOptions.DontRequireReceiver);
 
                 i++;
-            }
+            }*/
         }
     }
 }
