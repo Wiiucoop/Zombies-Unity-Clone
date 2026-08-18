@@ -1,0 +1,19 @@
+﻿<Properties>
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" PreferredExecutionTarget="MonoDevelop.Default" />
+  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/Resources/NewScripts/KraftAKick.cs">
+    <Files>
+      <File FileName="Assets/Resources/NewScripts/KraftAKickMachine.cs" Line="11" Column="19" />
+      <File FileName="Assets/Resources/NewScripts/JugPerkMachine.cs" Line="21" Column="14" />
+      <File FileName="Assets/MysteryBoxScript.cs" Line="116" Column="3" />
+      <File FileName="Assets/Resources/NewScripts/KraftAKick.cs" Line="63" Column="14" />
+      <File FileName="Assets/Resources/NewScripts/WeaponManager.cs" Line="588" Column="15" />
+      <File FileName="Assets/Resources/NewScripts/WeaponScriptNEW.cs" Line="515" Column="1" />
+      <File FileName="Assets/Resources/NewScripts/WeaponIndex.cs" Line="7" Column="30" />
+      <File FileName="Assets/wallPurchase.cs" Line="13" Column="3" />
+    </Files>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+</Properties>

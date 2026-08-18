@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+	<Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+	<Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+	<ProductVersion>10.0.20506</ProductVersion>
+	<SchemaVersion>2.0</SchemaVersion>
+	<ProjectGuid>{16A255C8-53D5-A196-6BB5-2D4E65B19658}</ProjectGuid>
+	<OutputType>Library</OutputType>
+	<AppDesignerFolder>Properties</AppDesignerFolder>
+	<RootNamespace></RootNamespace>
+	<AssemblyName>Assembly-CSharp</AssemblyName>
+	<TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+	<FileAlignment>512</FileAlignment>
+	<BaseDirectory>Assets</BaseDirectory>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+	<DebugSymbols>true</DebugSymbols>
+	<DebugType>full</DebugType>
+	<Optimize>false</Optimize>
+	<OutputPath>Temp\bin\Debug\</OutputPath>
+	<DefineConstants>DEBUG;TRACE;UNITY_5_1_1;UNITY_5_1;UNITY_5;ENABLE_NEW_BUGREPORTER;ENABLE_2D_PHYSICS;ENABLE_4_6_FEATURES;ENABLE_AUDIO;ENABLE_CACHING;ENABLE_CLOTH;ENABLE_DUCK_TYPING;ENABLE_FRAME_DEBUGGER;ENABLE_GENERICS;ENABLE_HOME_SCREEN;ENABLE_IMAGEEFFECTS;ENABLE_LIGHT_PROBES_LEGACY;ENABLE_MICROPHONE;ENABLE_MULTIPLE_DISPLAYS;ENABLE_PHYSICS;ENABLE_PHYSICS_PHYSX3;ENABLE_PLUGIN_INSPECTOR;ENABLE_SHADOWS;ENABLE_SINGLE_INSTANCE_BUILD_SETTING;ENABLE_SPRITES;ENABLE_TERRAIN;ENABLE_UNET;ENABLE_UNITYEVENTS;ENABLE_VR;ENABLE_WEBCAM;ENABLE_WWW;ENABLE_CLOUD_SERVICES;ENABLE_CLOUD_SERVICES_ANALYTICS;ENABLE_CLOUD_SERVICES_UNET;ENABLE_CLOUD_LICENSE;ENABLE_AUDIOMIXER_SUSPEND;ENABLE_EDITOR_METRICS;INCLUDE_DYNAMIC_GI;INCLUDE_GI;INCLUDE_IL2CPP;INCLUDE_DIRECTX12;PLATFORM_SUPPORTS_MONO;RENDER_SOFTWARE_CURSOR;ENABLE_LOCALIZATION;UNITY_STANDALONE_OSX;UNITY_STANDALONE;ENABLE_SUBSTANCE;ENABLE_GAMECENTER;ENABLE_TEXTUREID_MAP;ENABLE_RUNTIME_GI;ENABLE_MOVIES;ENABLE_NETWORK;ENABLE_CRUNCH_TEXTURE_COMPRESSION;ENABLE_WEBSOCKET_HOST;ENABLE_MONO;ENABLE_PROFILER;DEBUG;TRACE;UNITY_ASSERTIONS;UNITY_EDITOR;UNITY_EDITOR_64;UNITY_EDITOR_OSX;CROSS_PLATFORM_INPUT</DefineConstants>
+	<ErrorReport>prompt</ErrorReport>
+	<WarningLevel>4</WarningLevel>
+	<NoWarn>0169</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+	<DebugType>pdbonly</DebugType>
+	<Optimize>true</Optimize>
+	<OutputPath>Temp\bin\Release\</OutputPath>
+	<DefineConstants>TRACE</DefineConstants>
+	<ErrorReport>prompt</ErrorReport>
+	<WarningLevel>4</WarningLevel>
+	<NoWarn>0169</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+	<Reference Include="System" />
+    <Reference Include="System.XML" />
+	<Reference Include="System.Core" />
+	<Reference Include="System.Xml.Linq" />
+	<Reference Include="UnityEngine">
+	  <HintPath>/Applications/Unity/Unity.app/Contents/Frameworks/Managed/UnityEngine.dll</HintPath>
+	</Reference>
+	<Reference Include="UnityEditor">
+	  <HintPath>/Applications/Unity/Unity.app/Contents/Frameworks/Managed/UnityEditor.dll</HintPath>
+	</Reference>
+  </ItemGroup>
+  <ItemGroup>
+     <Compile Include="Assets\BRGBoostMovement.cs" />
+     <Compile Include="Assets\BoostMovement.cs" />
+     <Compile Include="Assets\EnemyController.cs" />
+     <Compile Include="Assets\FPSHangar\Standard Assets\Camera Scripts\MouseLook.cs" />
+     <Compile Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\BlurEffect.cs" />
+     <Compile Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\ColorCorrectionEffect.cs" />
+     <Compile Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\ContrastStretchEffect.cs" />
+     <Compile Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\GlowEffect.cs" />
+     <Compile Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\GrayscaleEffect.cs" />
+     <Compile Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\ImageEffectBase.cs" />
+     <Compile Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\ImageEffects.cs" />
+     <Compile Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\MotionBlur.cs" />
+     <Compile Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\NoiseEffect.cs" />
+     <Compile Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\SSAOEffect.cs" />
+     <Compile Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\SepiaToneEffect.cs" />
+     <Compile Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\TwirlEffect.cs" />
+     <Compile Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\VortexEffect.cs" />
+     <Compile Include="Assets\FPSHangar\_Source\Script\RoomWanderer.cs" />
+     <Compile Include="Assets\FPSHangar\_Source\VolumetricLight\VolumetricLight.cs" />
+     <Compile Include="Assets\FPSHangar\_Source\VolumetricLight\VolumetricLightSet.cs" />
+     <Compile Include="Assets\GameManagement.cs" />
+     <Compile Include="Assets\MysteryBoxScript.cs" />
+     <Compile Include="Assets\NEW FILES\Detach.cs" />
+     <Compile Include="Assets\NEW FILES\EnemySpawner.cs" />
+     <Compile Include="Assets\NEW FILES\LockCursor.cs" />
+     <Compile Include="Assets\NEW FILES\MinimapAdjustSize.cs" />
+     <Compile Include="Assets\NEW FILES\PlayerSpawner.cs" />
+     <Compile Include="Assets\NEW FILES\SkitEmiter.cs" />
+     <Compile Include="Assets\Resources\Meshes\Axe\MeleeScript.cs" />
+     <Compile Include="Assets\Resources\Meshes\BEAST\BeastAI.cs" />
+     <Compile Include="Assets\Resources\Meshes\BEAST\FadeOutDeadBody.cs" />
+     <Compile Include="Assets\Resources\Meshes\HelicopterArtwork\Scripts\Helicopter\HelicopterController.cs" />
+     <Compile Include="Assets\Resources\Meshes\HelicopterArtwork\Scripts\Helicopter\RotorHit.cs" />
+     <Compile Include="Assets\Resources\Meshes\HelicopterArtwork\VehicleCamera.cs" />
+     <Compile Include="Assets\Resources\Meshes\Zombie\AI.cs" />
+     <Compile Include="Assets\Resources\Meshes\grenadeOLDstyle\GrenadeScript.cs" />
+     <Compile Include="Assets\Resources\Meshes\grenadeOLDstyle\RotateGrenade.cs" />
+     <Compile Include="Assets\Resources\NewScripts\Activate.cs" />
+     <Compile Include="Assets\Resources\NewScripts\Billboard.cs" />
+     <Compile Include="Assets\Resources\NewScripts\CrosshairSimple.cs" />
+     <Compile Include="Assets\Resources\NewScripts\Delayeffect.cs" />
+     <Compile Include="Assets\Resources\NewScripts\Distance.cs" />
+     <Compile Include="Assets\Resources\NewScripts\FootStepsRigidbody.cs" />
+     <Compile Include="Assets\Resources\NewScripts\GameObjectSpeed.cs" />
+     <Compile Include="Assets\Resources\NewScripts\HeadLookScripts\Js\Hit.cs" />
+     <Compile Include="Assets\Resources\NewScripts\HeadLookScripts\Sharp\CursorHit.cs" />
+     <Compile Include="Assets\Resources\NewScripts\HeadLookScripts\Sharp\HeadLookController.cs" />
+     <Compile Include="Assets\Resources\NewScripts\JugPerkMachine.cs" />
+     <Compile Include="Assets\Resources\NewScripts\Juggernog.cs" />
+     <Compile Include="Assets\Resources\NewScripts\KraftAKick.cs" />
+     <Compile Include="Assets\Resources\NewScripts\KraftAKickMachine.cs" />
+     <Compile Include="Assets\Resources\NewScripts\LandMineDamage.cs" />
+     <Compile Include="Assets\Resources\NewScripts\Medic.cs" />
+     <Compile Include="Assets\Resources\NewScripts\MouseLook2.cs" />
+     <Compile Include="Assets\Resources\NewScripts\Pickup.cs" />
+     <Compile Include="Assets\Resources\NewScripts\PlayerDamageNew.cs" />
+     <Compile Include="Assets\Resources\NewScripts\RigidController.cs" />
+     <Compile Include="Assets\Resources\NewScripts\RotateBullet.cs" />
+     <Compile Include="Assets\Resources\NewScripts\ScoreManager.cs" />
+     <Compile Include="Assets\Resources\NewScripts\ShotGunScriptNEW.cs" />
+     <Compile Include="Assets\Resources\NewScripts\SniperScript.cs" />
+     <Compile Include="Assets\Resources\NewScripts\StabilizeKickback.cs" />
+     <Compile Include="Assets\Resources\NewScripts\WeaponIndex.cs" />
+     <Compile Include="Assets\Resources\NewScripts\WeaponManager.cs" />
+     <Compile Include="Assets\Resources\NewScripts\WeaponScriptNEW.cs" />
+     <Compile Include="Assets\Resources\NewScripts\explosionadvanced.cs" />
+     <Compile Include="Assets\Resources\OldScripts\AI\AIzombie.cs" />
+     <Compile Include="Assets\Resources\OldScripts\AI\AutoWayPoint.cs" />
+     <Compile Include="Assets\Resources\OldScripts\AI\ZombieDamage.cs" />
+     <Compile Include="Assets\Resources\OldScripts\LiftScripts\LiftScript.cs" />
+     <Compile Include="Assets\Resources\OldScripts\LiftScripts\LiftTriggerScript.cs" />
+     <Compile Include="Assets\Resources\OldScripts\Misc\AIRigidbody.cs" />
+     <Compile Include="Assets\Resources\OldScripts\Misc\DeadPlayerCamera.cs" />
+     <Compile Include="Assets\Resources\OldScripts\Misc\DestroyAfter.cs" />
+     <Compile Include="Assets\Resources\OldScripts\Misc\DetachChildrenAndDestroy.cs" />
+     <Compile Include="Assets\Resources\OldScripts\Misc\DropSound.cs" />
+     <Compile Include="Assets\Resources\OldScripts\Misc\FadeLight.cs" />
+     <Compile Include="Assets\Resources\OldScripts\Misc\FlashLight.cs" />
+     <Compile Include="Assets\Resources\OldScripts\Misc\HitSounds.cs" />
+     <Compile Include="Assets\Resources\OldScripts\Misc\RandomSound.cs" />
+     <Compile Include="Assets\Resources\OldScripts\PlayerScripts\CarCamera.cs" />
+     <Compile Include="Assets\Resources\OldScripts\Vehicle scripts\DoorTrigger.cs" />
+     <Compile Include="Assets\Resources\OldScripts\Vehicle scripts\FPSCcameraScript.cs" />
+     <Compile Include="Assets\Resources\OldScripts\Vehicle scripts\WehicleScript.cs" />
+     <Compile Include="Assets\Resources\OldScripts\WeaponScripts\ExplosionAdvanced.cs" />
+     <Compile Include="Assets\Resources\OldScripts\WeaponScripts\ExplosionScript.cs" />
+     <Compile Include="Assets\Resources\OldScripts\WeaponScripts\GranadeLauncer.cs" />
+     <Compile Include="Assets\Resources\OldScripts\WeaponScripts\Grenade.cs" />
+     <Compile Include="Assets\Resources\OldScripts\WeaponScripts\Rocket.cs" />
+     <Compile Include="Assets\Resources\OldScripts\WeaponScripts\RocketLauncher.cs" />
+     <Compile Include="Assets\Resources\OldScripts\WeaponScripts\ThrowScript.cs" />
+     <Compile Include="Assets\Resources\Prefabs\Prefabs\Particles\Particles\Legacy Particles\TimedObjectDestructor.cs" />
+     <Compile Include="Assets\ZombieController.cs" />
+     <Compile Include="Assets\boardScript.cs" />
+     <Compile Include="Assets\laserScript.cs" />
+     <Compile Include="Assets\laserScript2.cs" />
+     <Compile Include="Assets\playAnimation.cs" />
+     <Compile Include="Assets\wallPurchase.cs" />
+     <Compile Include="Assets\zombieScript.cs" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_BloomAndFlares\BlendOneOne.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\NoiseEffectShaderRGB.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_DepthOfField\SeparableWeightedBlurDof34.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\ShowAlphaChannel.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\GlowConeTap.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\SunShaftsComposite.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\ColorCorrectionCurves.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\ScreenSpaceAmbientObscurance.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_Antialiasing\NFAA.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_DepthOfField\TiltShiftHdrLensBlur.shader" />
+     <None Include="Assets\Resources\Shaders\Particle Add.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_BloomAndFlares\VignetteShader.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_DepthOfField\DepthOfFieldScatter.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\MotionBlur.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_BloomAndFlares\MobileBloom.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Particles\Sources\Shaders\Particle Alpha Blend (Queue +100).shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\GlowCompose.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\Contrast Stretch\MinMaxReduction.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_Antialiasing\SSAA.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\RadialBlur.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_DepthOfField\DepthOfFieldDX11.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\ContrastComposite.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_Antialiasing\FXAAPreset3.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\FisheyeShader.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\Contrast Stretch\Apply.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Skyboxes\_skybox info.txt" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\frag_ao.cginc" />
+     <None Include="Assets\Weapons\Scar\Materials\NewShader.shader" />
+     <None Include="Assets\Standard Assets\ParticleSystems\Shaders\PriorityParticleAlpha.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_DepthOfField\DepthOfField34.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_BloomAndFlares\MobileBlur.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\SSAOShader.shader" />
+     <None Include="Assets\Standard Assets\ParticleSystems\ParticleSystemsGuidelines.txt" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\ConvertDepth.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\ColorCorrectionCurvesSimple.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\NoiseEffectShaderYUV.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\GlowEffectDownsample.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\CreaseApply.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\ChromaticAberrationShader.shader" />
+     <None Include="Assets\Standard Assets\CrossPlatformInput\CrossPlatformInputGuidelines.txt" />
+     <None Include="Assets\Resources\Shaders\Bullet.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\GlobalFog.shader" />
+     <None Include="Assets\Standard Assets\ParticleSystems\Shaders\PriorityParticleAddSoft.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\Contrast Stretch\Luminance.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\ColorCorrectionSelective.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_DepthOfField\Bokeh34.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\CameraMotionBlurDX11.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_BloomAndFlares\SeparableBlurPlus.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_BloomAndFlares\MultiPassHollywoodFlares.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\BlurEffectConeTaps.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\CameraMotionBlur.shader" />
+     <None Include="Assets\FPSHangar\_Source\VolumetricLight\VolumetricLightDe.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_Antialiasing\DLAA.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\NoiseAndGrainDX11.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_BloomAndFlares\BrightPassFilter2.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_DepthOfField\SeparableBlur.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\MotionBlurClear.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\ColorCorrectionEffect.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\GrayscaleEffect.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\SepiaToneEffect.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\TwirlEffect.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\VortexEffect.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\Contrast Stretch\Adaptation.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\NoiseAndGrain.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\VignettingShader.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\Tonemapper.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_BloomAndFlares\BrightPassFilter.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_Antialiasing\FXAA2.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\ColorCorrection3DLut.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_BloomAndFlares\LensFlareCreate.shader" />
+     <None Include="Assets\FPSHangar\_Source\VolumetricLight\VolumetricLight.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\EdgeDetectNormals.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\PrepareSunShaftsBlur.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_BloomAndFlares\Blend.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\BlendModesOverlay.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\SimpleClear.shader" />
+     <None Include="Assets\Standard Assets\ParticleSystems\Shaders\PriorityParticleAdd.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_Antialiasing\FXAA3Console.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_Antialiasing\FXAAPreset2.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_BloomAndFlares\BlurAndFlares.shader" />
+     <None Include="Assets\FPSHangar\Standard Assets\Image Effects (Pro Only)\_Sources\Shaders\_BloomAndFlares\BlendForBloom.shader" />
+ <Reference Include="UnityEngine.UI">
+ <HintPath>/Applications/Unity/Unity.app/Contents/UnityExtensions/Unity/GUISystem/UnityEngine.UI.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.Networking">
+ <HintPath>/Applications/Unity/Unity.app/Contents/UnityExtensions/Unity/Networking/UnityEngine.Networking.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.Analytics">
+ <HintPath>/Applications/Unity/Unity.app/Contents/UnityExtensions/Unity/UnityAnalytics/UnityEngine.Analytics.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEditor.iOS.Extensions.Xcode">
+ <HintPath>/Applications/Unity/Unity.app/Contents/PlaybackEngines/iOSSupport/UnityEditor.iOS.Extensions.Xcode.dll</HintPath>
+ </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="Assembly-CSharp-firstpass.csproj">
+      <Project>{FB3CA271-F25F-0428-F251-8EA420B088B7}</Project>      <Name>Assembly-CSharp-firstpass</Name>    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+	   Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  
+</Project>
