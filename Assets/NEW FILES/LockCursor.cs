@@ -8,7 +8,8 @@ public class LockCursor : MonoBehaviour
     void Start()
     {
         Time.timeScale = 0;
-        Screen.lockCursor = false;
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = true;
     }
 
     void DidLockCursor()
@@ -36,19 +37,23 @@ public class LockCursor : MonoBehaviour
         // In standalone player we have to provide our own key
         // input for unlocking the cursor
         if (Input.GetKeyDown("escape"))
-            Screen.lockCursor = false;
+        {
+            Cursor.lockState = CursorLockMode.None; // Usually escape unlocks the cursor, change to Locked if you intended otherwise
+            Cursor.visible = true;
+        }
 
         // Did we lose cursor locking?
         // eg. because the user pressed escape
         // or because he switched to another application
-        // or because some script set Screen.lockCursor = false;
-        if (!Screen.lockCursor && wasLocked)
+        bool isLocked = (Cursor.lockState == CursorLockMode.Locked);
+
+        if (!isLocked && wasLocked)
         {
             wasLocked = false;
             DidUnlockCursor();
         }
         // Did we gain cursor locking?
-        else if (Screen.lockCursor && !wasLocked)
+        else if (isLocked && !wasLocked)
         {
             wasLocked = true;
             DidLockCursor();
@@ -57,11 +62,12 @@ public class LockCursor : MonoBehaviour
 
     void OnGUI()
     {
-        if (Screen.lockCursor == false)
+        if (Cursor.lockState != CursorLockMode.Locked)
         {
             if (GUI.Button(new Rect(Screen.width - 120, 20, 100, 30), "Lock Cursor"))
             {
-                Screen.lockCursor = true;
+                Cursor.lockState = CursorLockMode.Locked;
+                Cursor.visible = false;
                 Time.timeScale = 1;
             }
         }

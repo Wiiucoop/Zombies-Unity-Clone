@@ -81,7 +81,6 @@
      <Compile Include="Assets\NEW FILES\LockCursor.cs" />
      <Compile Include="Assets\NEW FILES\MinimapAdjustSize.cs" />
      <Compile Include="Assets\NEW FILES\PlayerSpawner.cs" />
-     <Compile Include="Assets\NEW FILES\SkitEmiter.cs" />
      <Compile Include="Assets\playAnimation.cs" />
      <Compile Include="Assets\Resources\Meshes\Axe\MeleeScript.cs" />
      <Compile Include="Assets\Resources\Meshes\BEAST\BeastAI.cs" />

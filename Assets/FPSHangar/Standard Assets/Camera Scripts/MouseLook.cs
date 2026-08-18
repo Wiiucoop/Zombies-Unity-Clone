@@ -39,38 +39,41 @@ public class MouseLook : MonoBehaviour {
 	public bool hasDashed = false;
 
 	void Update ()
-	{
-		if (axes == RotationAxes.MouseXAndY)
-		{
-			// Read the mouse input axis
-			rotationX += Input.GetAxis("Mouse X") * sensitivityX;
-			rotationY += Input.GetAxis("Mouse Y") * sensitivityY;
+    {
+        if (axes == RotationAxes.MouseXAndY)
+        {
+            // Read the mouse input axis
+            rotationX += Input.GetAxis("Mouse X") * sensitivityX;
+            rotationY += Input.GetAxis("Mouse Y") * sensitivityY;
 
-			rotationX = ClampAngle (rotationX, minimumX, maximumX);
-			rotationY = ClampAngle (rotationY, minimumY, maximumY);
-			
-			Quaternion xQuaternion = Quaternion.AxisAngle (Vector3.up, Mathf.Deg2Rad * rotationX);
-			Quaternion yQuaternion = Quaternion.AxisAngle (Vector3.left, Mathf.Deg2Rad * rotationY);
-			
-			transform.localRotation = originalRotation * xQuaternion * yQuaternion;
-		}
-		else if (axes == RotationAxes.MouseX)
-		{
-			rotationX += Input.GetAxis("Mouse X") * sensitivityX;
-			rotationX = ClampAngle (rotationX, minimumX, maximumX);
+            rotationX = ClampAngle (rotationX, minimumX, maximumX);
+            rotationY = ClampAngle (rotationY, minimumY, maximumY);
+            
+            // Fixed: Use Quaternion.AngleAxis with degrees
+            Quaternion xQuaternion = Quaternion.AngleAxis (rotationX, Vector3.up);
+            Quaternion yQuaternion = Quaternion.AngleAxis (rotationY, Vector3.left);
+            
+            transform.localRotation = originalRotation * xQuaternion * yQuaternion;
+        }
+        else if (axes == RotationAxes.MouseX)
+        {
+            rotationX += Input.GetAxis("Mouse X") * sensitivityX;
+            rotationX = ClampAngle (rotationX, minimumX, maximumX);
 
-			Quaternion xQuaternion = Quaternion.AxisAngle (Vector3.up, Mathf.Deg2Rad * rotationX);
-			transform.localRotation = originalRotation * xQuaternion;
-		}
-		else
-		{
-			rotationY += Input.GetAxis("Mouse Y") * sensitivityY;
-			rotationY = ClampAngle (rotationY, minimumY, maximumY);
+            // Fixed: Use Quaternion.AngleAxis with degrees
+            Quaternion xQuaternion = Quaternion.AngleAxis (rotationX, Vector3.up);
+            transform.localRotation = originalRotation * xQuaternion;
+        }
+        else
+        {
+            rotationY += Input.GetAxis("Mouse Y") * sensitivityY;
+            rotationY = ClampAngle (rotationY, minimumY, maximumY);
 
-			Quaternion yQuaternion = Quaternion.AxisAngle (Vector3.left, Mathf.Deg2Rad * rotationY);
-			transform.localRotation = originalRotation * yQuaternion;
-		}
-
+            // Fixed: Use Quaternion.AngleAxis with degrees
+            Quaternion yQuaternion = Quaternion.AngleAxis (rotationY, Vector3.left);
+            transform.localRotation = originalRotation * yQuaternion;
+        }
+    
 
 		//added functionality
 	}

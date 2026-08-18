@@ -8,7 +8,8 @@ public class laserScript2 : MonoBehaviour {
 	// Use this for initialization
 	void Start () {
 		laserLine = GetComponent<LineRenderer> ();
-		laserLine.SetWidth (.2f, .2f);
+		laserLine.startWidth = 0.2f;
+        laserLine.endWidth = 0.2f;
 	}
 	
 	// Update is called once per frame

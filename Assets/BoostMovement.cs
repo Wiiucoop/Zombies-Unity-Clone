@@ -24,7 +24,8 @@ public class BoostMovement : MonoBehaviour {
 	// Use this for initialization
 	void Start () {
 		controller = GetComponent <CharacterController> ();
-		Screen.lockCursor = true;
+		Cursor.lockState = CursorLockMode.Locked;
+    	Cursor.visible = false;
 	}
 	
 	// Update is called once per frame

@@ -87,7 +87,7 @@ public class EnemyController : MonoBehaviour {
 	{
 		// The enemy is dead.
 		isDead = true;
-		nav.Stop ();
+		nav.isStopped = true;
 		// Turn the collider into a trigger so shots can pass through it.
 		capsuleCollider.isTrigger = true;
 		capsuleCollider.enabled = false;
@@ -142,7 +142,7 @@ public class EnemyController : MonoBehaviour {
 			if(collide.gameObject.GetComponent<Renderer>().enabled)
 			{
 				behindWall = true;
-				nav.Stop ();
+				nav.isStopped = true;
 				if(Attack ())
 				{
 					collide.GetComponent<Collider>().SendMessageUpwards("RemoveBoard", SendMessageOptions.RequireReceiver);
@@ -151,7 +151,7 @@ public class EnemyController : MonoBehaviour {
 			}
 			else if(behindWall)
 			{
-				nav.Resume();
+				nav.isStopped = false;
 				behindWall = false;
 				anim.SetTrigger("JumpThrough");
 			}

@@ -23,7 +23,8 @@ public class GameManagement : MonoBehaviour {
 
 	// Use this for initialization
 	void Awake () {
-		Screen.lockCursor = true;
+		Cursor.lockState = CursorLockMode.Locked;
+    	Cursor.visible = false;
 		
 	}
 
