@@ -27,9 +27,10 @@ public class MouseLook2 : MonoBehaviour {
 
 	void Update ()
 	{
-		if(!Screen.lockCursor){
-			return;
-		}
+		if (Cursor.lockState != CursorLockMode.Locked)
+        {
+            return;
+        }
 		if (axes == RotationAxes.MouseXAndY)
 		{
 			// Read the mouse input axis

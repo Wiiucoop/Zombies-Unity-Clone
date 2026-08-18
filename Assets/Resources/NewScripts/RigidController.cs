@@ -75,7 +75,8 @@ public class RigidController : MonoBehaviour
         rayDistance = coll.height * .5f + coll.radius;
         playerWeapons.GetComponent<Animation>().wrapMode = WrapMode.Loop;
 
-		Screen.lockCursor = true;
+		Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
     }
 
     void FixedUpdate()
