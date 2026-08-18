@@ -1,11 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 11.00
 # Visual Studio 2010
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zombies-Unity-Clone", "Assembly-CSharp-firstpass.csproj", "{D6F2C7E5-9BF5-F009-10A5-12822E4FA839}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-firstpass", "Assembly-CSharp-firstpass.csproj", "{D6F2C7E5-9BF5-F009-10A5-12822E4FA839}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zombies-Unity-Clone", "Assembly-CSharp.csproj", "{6706B250-27BB-D19C-7AD2-3AFBB55A0F7A}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{6706B250-27BB-D19C-7AD2-3AFBB55A0F7A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zombies-Unity-Clone", "Assembly-CSharp-Editor.csproj", "{8205106E-9573-2451-8975-AB1357C222C2}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{8205106E-9573-2451-8975-AB1357C222C2}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
