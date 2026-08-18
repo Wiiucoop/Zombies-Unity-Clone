@@ -40,11 +40,13 @@ public class explosionadvanced : MonoBehaviour
         }
 
         // stop emitting particles
-        if (GetComponent<ParticleEmitter>())
+        ParticleSystem ps = GetComponent<ParticleSystem>();
+        if (ps != null)
         {
-            GetComponent<ParticleEmitter>().emit = true;
+            var emission = ps.emission;
+            emission.enabled = true;
             yield return new WaitForSeconds(0.5f);
-            GetComponent<ParticleEmitter>().emit = false;
+            emission.enabled = false;
         }
 
         // destroy the explosion after a while

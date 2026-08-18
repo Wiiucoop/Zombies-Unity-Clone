@@ -30,11 +30,14 @@ public class Rocket : MonoBehaviour
     void Kill()
     {
         // Stop emitting particles in any children
-        ParticleEmitter emitter = GetComponentInChildren<ParticleEmitter>();
-        if (emitter)
-            emitter.emit = false;
+        ParticleSystem emitter = GetComponentInChildren<ParticleSystem>();
+        if (emitter != null)
+        {
+            var emission = emitter.emission;
+            emission.enabled = false;
+        }
 
-        // Detach children - We do this to detach the trail rendererer which should be set up to auto destruct
+        // Detach children - We do this to detach the trail renderer which should be set up to auto destruct
         transform.DetachChildren();
 
         // Destroy the projectile
