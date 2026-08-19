@@ -1,12 +1,22 @@
 fileFormatVersion: 2
 guid: 358b1d4ac3c497c4d93eef395bfe1f68
 AudioImporter:
-  serializedVersion: 4
-  format: 0
-  quality: .239995003
-  stream: 1
-  3D: 0
+  externalObjects: {}
+  serializedVersion: 6
+  defaultSettings:
+    loadType: 1
+    sampleRateSetting: 0
+    sampleRateOverride: 0
+    compressionFormat: 1
+    quality: 0.239995
+    conversionMode: 0
+  platformSettingOverrides: {}
   forceToMono: 1
-  useHardware: 0
-  loopable: 0
+  normalize: 1
+  preloadAudioData: 1
+  loadInBackground: 0
+  ambisonic: 0
+  3D: 0
   userData: 
+  assetBundleName: 
+  assetBundleVariant: 
